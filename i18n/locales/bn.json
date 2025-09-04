@@ -1,0 +1,281 @@
+{
+  "SettingsScreen": {
+    "account": "অ্যাকাউন্ট",
+    "editProfile": "প্রোফাইল সম্পাদনা",
+    "changePassword": "পাসওয়ার্ড পরিবর্তন",
+    "preferences": "পছন্দসমূহ",
+    "notifications": "নোটিফিকেশন",
+    "darkMode": "ডার্ক মোড",
+    "language": "ভাষা",
+    "support": "সহায়তা",
+    "helpSupport": "সহায়তা ও সমর্থন",
+    "aboutApp": "অ্যাপ সম্পর্কে",
+    "chatBot": "চ্যাট বট",
+    "logOut": "লগ আউট",
+     "scanner": "স্ক্যানার"
+  },
+  "LoginScreen": {
+    "validationError": "যাচাই ত্রুটি",
+    "enterEmailPassword": "অনুগ্রহ করে ইমেইল এবং পাসওয়ার্ড দুটোই লিখুন।",
+    "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+    "login": "লগ ইন",
+    "noAccount": "অ্যাকাউন্ট নেই?",
+    "signUp": "সাইন আপ",
+    "loginFailed": "লগইন ব্যর্থ হয়েছে",
+    "unexpectedError": "অপ্রত্যাশিত প্রতিক্রিয়া",
+    "error": "ত্রুটি",
+    "unableToLogin": "লগ ইন করা সম্ভব নয়। পরে আবার চেষ্টা করুন।",
+    "email": "ইমেইল",
+    "password": "পাসওয়ার্ড"
+  },
+  "WelcomeScreen": {
+    "title": "ফিল্ড ট্র্যাকিং অ্যাপ",
+    "tagline": "সহজেই আপনার ফিল্ড কার্যক্রম ট্র্যাক, ম্যানেজ এবং অপ্টিমাইজ করুন।",
+    "button": "স্বাগতম",
+    "noAccount": "অ্যাকাউন্ট নেই?",
+    "register": "রেজিস্টার"
+  },
+  "HomeScreen": {
+    "weeklyTaskSummary": "📊 সাপ্তাহিক কাজের সারসংক্ষেপ",
+    "yourLocation": "🗺️ আপনার অবস্থান",
+    "fetchingLocation": "অবস্থান সংগ্রহ করা হচ্ছে...",
+    "total": "মোট",
+    "open": "খোলা",
+    "closed": "বন্ধ",
+    "working": "কাজ চলছে",
+     "attendance": "উপস্থিতি",
+
+    "present": "উপস্থিত",
+    "absent": "অনুপস্থিত",
+     "today": "আজ",
+    "weekly": "সাপ্তাহিক",
+    "monthly": "মাসিক",
+    "noEmployees": "কোনো কর্মচারী পাওয়া যায়নি"
+  },
+  "ExpenseScreen": {
+    "title": "খরচ",
+    "add": "+ যোগ করুন",
+    "tabs": {
+      "All": "সব",
+      "Pending": "অপেক্ষমাণ",
+      "Approved": "অনুমোদিত",
+      "Rejected": "প্রত্যাখ্যাত",
+      "Paid Out": "পরিশোধিত"
+    },
+    "status": {
+      "Pending": "অপেক্ষমাণ",
+      "Approved": "অনুমোদিত",
+      "Rejected": "প্রত্যাখ্যাত",
+      "Paid Out": "পরিশোধিত"
+    }
+  },
+  "AddExpenseScreen": {
+    "addExpense": "খরচ যোগ করুন",
+    "ticketNo": "টিকিট নম্বর",
+    "selectTicket": "টিকিট নির্বাচন করুন",
+    "missingTask": "কাজ অনুপস্থিত",
+    "pleaseSelectTask": "অনুগ্রহ করে প্রথমে একটি কাজ নির্বাচন করুন।",
+    "missingFields": "ঘাটতি ফিল্ড",
+    "pleaseFillAllFields": "সব ফিল্ড পূরণ করুন এবং একটি সংযুক্তি আপলোড করুন।",
+    "saved": "সংরক্ষিত",
+    "expenseSaved": "{{category}} খরচ সফলভাবে সংরক্ষিত হয়েছে।",
+    "amount": "পরিমাণ",
+    "note": "নোট",
+    "attachBill": "বিল সংযুক্ত করুন",
+    "addExpenseButton": "খরচ যোগ করুন",
+    "allExpensesAdded": "এই টিকিটের জন্য সব ধরণের খরচ ইতিমধ্যেই যোগ করা হয়েছে।"
+  },
+  "TaskScreen": {
+    "tasks": " নতুন কাজ",
+    "openTasks": "চলমান",
+    "closedTasks": "বন্ধ কাজ",
+    "inProgressTasks": "চলমান কাজ",
+    "taskNo": "টিকিট নম্বর",
+    "taskTitle": "কাজের শিরোনাম",
+    "taskDescription": "কাজের বিবরণ",
+    "assignedTo": "দায়িত্বপ্রাপ্ত",
+    "assignedBy": "যিনি দায়িত্ব দিয়েছেন",
+    "priority": "অগ্রাধিকার",
+    "status": "অবস্থা",
+    "startDate": "শুরুর তারিখ",
+    "dueDate": "শেষ তারিখ",
+    "completedDate": "সমাপ্তির তারিখ",
+    "attachments": "সংযুক্তি",
+    "comments": "মন্তব্য",
+    "addComment": "মন্তব্য যোগ করুন",
+    "updateStatus": "অবস্থা আপডেট করুন",
+    "noTasksFound": "কোনো কাজ পাওয়া যায়নি।",
+    "accept": "গ্রহণ করুন",
+    "decline": "প্রত্যাখ্যান করুন",
+    "category": "বিভাগ",
+    "type": "ধরন",
+    "siteAddress": "সাইট ঠিকানা",
+    "subject": "বিষয়",
+    "Name": "নাম",
+    "Contact": "যোগাযোগ",
+    "siteName": "সাইটের নাম",
+    "targetDate": "লক্ষ্য তারিখ",
+    "closeDate": "বন্ধের তারিখ"
+  },
+  "TicketDetailsScreen": {
+    "name": "নাম",
+    "TaskNo": "কাজ নম্বর",
+    "owner": "মালিক",
+    "assignee": "দায়িত্বপ্রাপ্ত",
+    "start": "শুরু",
+    "findRoute": "রুট খুঁজুন",
+    "category": "বিভাগ",
+    "subCategory": "উপ-বিভাগ",
+    "severity": "অগ্রাধিকার",
+    "site": "সাইট",
+    "contact": "যোগাযোগ",
+    "firstOpened": "প্রথম খোলা হয়েছে",
+    "closedDate": "বন্ধের তারিখ",
+    "targetEndTime": "লক্ষ্য শেষ সময়",
+    "taskType": "কাজের ধরন",
+    "requisition": "রিকুইজিশন বিস্তারিত",
+    "ticket": "টিকিট বিস্তারিত"
+  },
+  "ProgressTrackerScreen": {
+    "title": "কাজের অগ্রগতি ট্র্যাকার",
+    "descriptionPlaceholder": "বিবরণ লিখুন",
+    "goToSignature": "স্বাক্ষরে যান",
+    "Requisition": "রিকুইজিশন",
+    "completeStep": "ধাপ সম্পূর্ণ করুন",
+    "steps": {
+      "pending": "অপেক্ষমাণ",
+      "started": "শুরু হয়েছে",
+      "inProgress": "চলমান",
+      "onSite": "সাইটে",
+      "workCompleted": "কাজ সম্পন্ন",
+      "reportSubmitted": "রিপোর্ট জমা",
+      "verified": "যাচাই করা হয়েছে",
+      "finished": "শেষ হয়েছে"
+    }
+  },
+  "signature": {
+    "title": "স্বাক্ষর",
+    "instruction": "অনুগ্রহ করে নিচে স্বাক্ষর করুন এবং একটি মন্তব্য লিখুন।",
+    "placeholder": "আপনার মন্তব্য লিখুন",
+    "clear": "মুছে ফেলুন",
+    "submit": "জমা দিন",
+    "successTitle": "✅ সফল",
+    "successMessage": "স্বাক্ষর সফলভাবে সংরক্ষিত হয়েছে!",
+    "holdOnTitle": "✋ অপেক্ষা করুন",
+    "holdOnMessage": "জমা দেওয়ার আগে অনুগ্রহ করে স্বাক্ষর করুন।",
+    "requiredTitle": "✍️ প্রয়োজনীয়",
+    "requiredMessage": "অনুগ্রহ করে একটি মন্তব্য লিখুন।"
+  },
+  "attendanceList": {
+    "employeeList": "কর্মচারীর তালিকা",
+    "calendar": "ক্যালেন্ডার",
+    "camera": "ক্যামেরা",
+    "success": "সফল",
+    "attendanceSubmitted": "উপস্থিতি জমা দেওয়া হয়েছে!",
+    "incomplete": "অসম্পূর্ণ",
+    "markAllAttendance": "অনুগ্রহ করে সব কর্মচারীর উপস্থিতি চিহ্নিত করুন।",
+    "submitAttendance": "উপস্থিতি জমা দিন",
+    "presentShort": "উ",
+    "absentShort": "অ",
+    "permissionRequired": "অনুমতি প্রয়োজন",
+    "cameraPermissionMessage": "ক্যামেরা অ্যাক্সেস প্রয়োজন।",
+    "contactNO": "কোনো যোগাযোগ পাওয়া যায়নি"
+  },
+  "attendanceRecord": {
+    "title": "উপস্থিতি",
+    "record": "উপস্থিতির রেকর্ড",
+    "tabs": {
+      "today": "আজ",
+      "weekly": "সাপ্তাহিক",
+      "monthly": "মাসিক"
+    },
+    "status": {
+      "present": "উপস্থিত",
+      "absent": "অনুপস্থিত",
+      "leave": "ছুটি"
+    },
+    "noData": "কোনো উপস্থিতির তথ্য পাওয়া যায়নি।"
+  },
+  "RequisitionScreen": {
+    "title": "রিকুইজিশন যোগ করুন",
+    "uploadedDocuments": "ডকুমেন্ট আপলোড করুন",
+     "documents": "নথি",
+    "camera": "ক্যামেরা",
+    "fields": {
+      "title": "শিরোনাম",
+      "description": "বিবরণ"
+    },
+    "placeholders": {
+      "title": "রিকুইজিশন শিরোনাম লিখুন",
+      "description": "বিবরণ লিখুন"
+    },
+    "submit": "জমা দিন"
+  },
+  "changePassword": {
+    "current": "বর্তমান পাসওয়ার্ড",
+    "new": "নতুন পাসওয়ার্ড",
+    "confirm": "নতুন পাসওয়ার্ড নিশ্চিত করুন",
+    "placeholderCurrent": "বর্তমান পাসওয়ার্ড লিখুন",
+    "placeholderNew": "নতুন পাসওয়ার্ড লিখুন",
+    "placeholderConfirm": "নতুন পাসওয়ার্ড নিশ্চিত করুন",
+    "update": "পাসওয়ার্ড আপডেট করুন",
+    "errorFill": "সব ফিল্ড পূরণ করুন",
+    "errorMismatch": "নতুন পাসওয়ার্ড মেলেনি",
+    "errorGeneric": "পাসওয়ার্ড পরিবর্তন ব্যর্থ হয়েছে। আবার চেষ্টা করুন।"
+  },
+  "chatBotScreen": {
+    "welcome": "হ্যালো! আমি কীভাবে আপনাকে সাহায্য করতে পারি?",
+    "liveSupport": "লাইভ সাপোর্ট",
+    "Type_a_message": "একটি বার্তা লিখুন",
+    "faq_openingHours": "আপনাদের খোলার সময় কখন?",
+    "faq_refundPolicy": "আপনাদের রিফান্ড নীতি কী?",
+    "faq_contactInfo": "আমি কীভাবে আপনাদের সাথে যোগাযোগ করতে পারি?",
+    "faq_openingHours_answer": "আমরা সোমবার থেকে শনিবার সকাল ৯টা থেকে রাত ৯টা পর্যন্ত খোলা থাকি।",
+    "faq_refundPolicy_answer": "ক্রয়ের ৩০ দিনের মধ্যে রসিদসহ রিফান্ড পাওয়া যাবে।",
+    "faq_contactInfo_answer": "আপনি আমাদের সাথে support@example.com এ যোগাযোগ করতে পারেন অথবা 123-456-7890 নম্বরে কল করতে পারেন।"
+  },
+  "EditProfile": {
+    "name": "পুরো নাম",
+    "namePlaceholder": "আপনার নাম লিখুন",
+    "email": "ইমেইল ঠিকানা",
+    "emailPlaceholder": "আপনার ইমেইল লিখুন",
+    "phone": "ফোন নম্বর",
+    "phonePlaceholder": "আপনার ফোন নম্বর লিখুন",
+    "save": "পরিবর্তন সংরক্ষণ করুন",
+    "changePhoto": "ছবি পরিবর্তন করুন",
+    "permissionDenied": "ছবিতে অ্যাক্সেসের অনুমতি দেওয়া হয়নি"
+  },
+  "Register": {
+    "name": "পুরো নাম",
+    "namePlaceholder": "আপনার পুরো নাম লিখুন",
+    "email": "ইমেইল ঠিকানা",
+    "emailPlaceholder": "আপনার ইমেইল লিখুন",
+    "phone": "ফোন নম্বর",
+    "phonePlaceholder": "আপনার ফোন নম্বর লিখুন",
+    "password": "পাসওয়ার্ড",
+    "passwordPlaceholder": "আপনার পাসওয়ার্ড লিখুন",
+    "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+    "confirmPasswordPlaceholder": "আপনার পাসওয়ার্ড পুনরায় লিখুন",
+    "createAccount": "অ্যাকাউন্ট তৈরি করুন",
+    "fillAllFields": "অনুগ্রহ করে সব ফিল্ড পূরণ করুন।",
+    "passwordMismatch": "পাসওয়ার্ড মেলেনি।",
+    "permissionDenied": "ছবিতে অ্যাক্সেসের অনুমতি দেওয়া হয়নি"
+  },
+  "ForgotPassword": {
+    "title": "পাসওয়ার্ড ভুলে গেছেন?",
+    "subtitle": "আপনার নিবন্ধিত ইমেইল ঠিকানা লিখুন, আমরা একটি রিসেট লিঙ্ক পাঠাবো।",
+    "email": "ইমেইল ঠিকানা",
+    "emailPlaceholder": "আপনার ইমেইল লিখুন",
+    "sendLink": "রিসেট লিঙ্ক পাঠান",
+    "enterEmail": "অনুগ্রহ করে আপনার ইমেইল লিখুন।",
+    "linkSent": "পাসওয়ার্ড রিসেট লিঙ্ক পাঠানো হয়েছে!",
+    "sentTo": "আমরা এটি পাঠিয়েছি"
+  },
+  "AboutScreen": {
+    "title": "ফিল্ড ট্র্যাকিং অ্যাপ সম্পর্কে",
+    "description": "আমাদের ফিল্ড ট্র্যাকিং অ্যাপ সংস্থাগুলিকে তাদের ফিল্ড এজেন্টদের রিয়েল-টাইমে মনিটর এবং ম্যানেজ করতে সাহায্য করে। লাইভ লোকেশন ট্র্যাকিং থেকে কাজের অবস্থা মনিটরিং এবং উপস্থিতি ম্যানেজমেন্ট—সব এক জায়গায়।",
+    "featuresTitle": "মূল বৈশিষ্ট্য",
+    "missionTitle": "আমাদের লক্ষ্য",
+    "mission": "আমরা একটি একক প্ল্যাটফর্মে ফিল্ড অপারেশনকে সহজ করতে চাই যাতে কর্মীদের উৎপাদনশীলতা ট্র্যাক, ম্যানেজ এবং বিশ্লেষণ করা যায়, পাশাপাশি স্বচ্ছতা এবং দায়বদ্ধতা নিশ্চিত করা যায়।"
+  }
+}

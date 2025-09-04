@@ -1,0 +1,282 @@
+{
+  "SettingsScreen": {
+    "account": "Account",
+    "editProfile": "Edit Profile",
+    "changePassword": "Change Password",
+    "preferences": "Preferences",
+    "notifications": "Notifications",
+    "darkMode": "Dark Mode",
+    "language": "Language",
+    "support": "Support",
+    "helpSupport": "Help & Support",
+    "aboutApp": "About App",
+    "chatBot": "Chat Bot",
+    "logOut": "Log Out",
+    "scanner": "Scanner"
+  },
+  "LoginScreen": {
+    "validationError": "Validation Error",
+    "enterEmailPassword": "Please enter both email and password.",
+    "forgotPassword": "Forgot Password?",
+    "login": "Log in",
+    "noAccount": "Don’t have an account?",
+    "signUp": "Sign Up",
+    "loginFailed": "Login Failed",
+    "unexpectedError": "Unexpected response",
+    "error": "Error",
+    "unableToLogin": "Unable to login. Please try again later.",
+    "email": "Email",
+    "password": "Password"
+  },
+  "WelcomeScreen": {
+    "title": "Field Track App",
+    "tagline": "Track, manage, and optimize your field activities with ease.",
+    "button": "WELCOME",
+    "noAccount": "DON’T HAVE AN ACCOUNT?",
+    "register": "REGISTER"
+  },
+  "HomeScreen": {
+    "weeklyTaskSummary": "📊 Weekly Task Summary",
+    "yourLocation": "🗺️ Your Location",
+    "fetchingLocation": "Fetching location...",
+    "total": "Total",
+    "open": "Open",
+    "closed": "Closed",
+    "working": "Working",
+    "present": "Present",
+    "absent": "Absent",
+    "attendance": "Attendance",
+      "today": "Today",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "noEmployees": "No employees found"
+  },
+  "ExpenseScreen": {
+    "title": "Expense",
+    "add": "+ Add",
+    "tabs": {
+      "All": "All",
+      "Pending": "Pending",
+      "Approved": "Approved",
+      "Rejected": "Rejected",
+      "Paid Out": "Paid Out"
+    },
+    "status": {
+      "Pending": "Pending",
+      "Approved": "Approved",
+      "Rejected": "Rejected",
+      "Paid Out": "Paid Out"
+    }
+  },
+  "AddExpenseScreen": {
+    "addExpense": "Add Expense",
+    "ticketNo": "Ticket No",
+    "selectTicket": "Select Ticket",
+    "missingTask": "Missing Task",
+    "pleaseSelectTask": "Please select a Task first.",
+    "missingFields": "Missing Fields",
+    "pleaseFillAllFields": "Please fill all fields and upload an attachment.",
+    "saved": "Saved",
+    "expenseSaved": "{{category}} expense saved successfully.",
+    "amount": "Amount",
+    "note": "Note",
+    "attachBill": "Attach Bill",
+    "addExpenseButton": "Add Expense",
+    "allExpensesAdded": "All expense types are already added for this ticket."
+  },
+  "TaskScreen": {
+    "tasks": " New Tasks",
+    "openTasks": "In Progress",
+    "closedTasks": "Closed Tasks",
+    "inProgressTasks": "In Progress Tasks",
+    "taskNo": "TICKET NO",
+    "taskTitle": "Task Title",
+    "taskDescription": "Task Description",
+    "assignedTo": "Assigned To",
+    "assignedBy": "Assigned By",
+    "priority": "Priority",
+    "status": "Status",
+    "startDate": "Start Date",
+    "dueDate": "Due Date",
+    "completedDate": "Completed Date",
+    "attachments": "Attachments",
+    "comments": "Comments",
+    "addComment": "Add Comment",
+    "updateStatus": "Update Status",
+    "noTasksFound": "No tasks found.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "category": "Category",
+    "type": "Type",
+    "siteAddress": "Site Address",
+    "subject": "Subject",
+    "Name": "Name",
+    "Contact": "Contact",
+    "siteName": "Site Name",
+    "targetDate": "Target Date",
+    "closeDate": "Close Date"
+  },
+  "TicketDetailsScreen": {
+    "name": "Name",
+    "TaskNo": "TASK NO",
+    "owner": "Owner",
+    "assignee": "Assignee",
+    "start": "Start",
+    "findRoute": "Find Route",
+    "category": "Category",
+    "subCategory": "Sub Category",
+    "severity": "Priority",
+    "site": "Site",
+    "contact": "Contact",
+    "firstOpened": "First Opened",
+    "closedDate": "Closed Date",
+    "targetEndTime": "Target End Time",
+    "taskType": "Task Type",
+    "requisition": "Requisition Details",
+    "ticket": "Ticket Details"
+  },
+  "ProgressTrackerScreen": {
+    "title": "Task Progress Tracker",
+    "descriptionPlaceholder": "Enter description",
+    "goToSignature": "Go to Signature",
+    "Requisition": "Requisition",
+    "completeStep": "Complete Step",
+    "steps": {
+      "pending": "Pending",
+      "started": "Started",
+      "inProgress": "In Progress",
+      "onSite": "On Site",
+      "workCompleted": "Work Completed",
+      "reportSubmitted": "Report Submitted",
+      "verified": "Verified",
+      "finished": "Finished"
+    }
+  },
+  "signature": {
+    "title": "Signature",
+    "instruction": "Please sign below and enter a remark.",
+    "placeholder": "Enter your remark",
+    "clear": "Clear",
+    "submit": "Submit",
+    "successTitle": "✅ Success",
+    "successMessage": "Signature saved successfully!",
+    "holdOnTitle": "✋ Hold on",
+    "holdOnMessage": "Please sign before submitting.",
+    "requiredTitle": "✍️ Required",
+    "requiredMessage": "Please enter a remark."
+  },
+  "attendanceList": {
+    "employeeList": "Employee List",
+    "calendar": "Calendar",
+    "camera": "Camera",
+    "success": "Success",
+    "attendanceSubmitted": "Attendance submitted!",
+    "incomplete": "Incomplete",
+    "markAllAttendance": "Please mark attendance for all employees.",
+    "submitAttendance": "Submit Attendance",
+    "presentShort": "P",
+    "absentShort": "A",
+    "permissionRequired": "Permission required",
+    "cameraPermissionMessage": "Camera access is needed.",
+    "contactNO": "No Contact Found",
+    "takePhotoBeforeSubmit":"Please Upload Photo Before Submit",
+    "photoRequired":"Photo Required"
+  },
+  "attendanceRecord": {
+    "title": "Attendance",
+    "record": "Attendance Record",
+    "tabs": {
+      "today": "Today",
+      "weekly": "Weekly",
+      "monthly": "Monthly"
+    },
+    "status": {
+      "present": "Present",
+      "absent": "Absent",
+      "leave": "Leave"
+    },
+    "noData": "No attendance data found."
+  },
+  "RequisitionScreen": {
+    "title": "Add Requisition",
+    "uploadedDocuments": "Upload Documets",
+    "documents": "Documet",
+    "camera": "Camera",
+    "fields": {
+      "title": "Title",
+      "description": "Description"
+    },
+    "placeholders": {
+      "title": "Enter requisition title",
+      "description": "Enter description"
+    },
+    "submit": "Submit"
+  },
+  "changePassword": {
+    "current": "Current Password",
+    "new": "New Password",
+    "confirm": "Confirm New Password",
+    "placeholderCurrent": "Enter current password",
+    "placeholderNew": "Enter new password",
+    "placeholderConfirm": "Confirm new password",
+    "update": "Update Password",
+    "errorFill": "Please fill all fields",
+    "errorMismatch": "New passwords do not match",
+    "errorGeneric": "Failed to change password. Please try again."
+  },
+  "chatBotScreen": {
+    "welcome": "Hi! How can I help you today?",
+    "liveSupport": "Live Support",
+    "Type_a_message": "Type a message",
+    "faq_openingHours": "What are your opening hours?",
+    "faq_refundPolicy": "What is your refund policy?",
+    "faq_contactInfo": "How can I contact you?",
+    "faq_openingHours_answer": "We are open from 9 AM to 9 PM, Monday to Saturday.",
+    "faq_refundPolicy_answer": "Refunds are available within 30 days of purchase with receipt.",
+    "faq_contactInfo_answer": "You can contact us at support@example.com or call 123-456-7890."
+  },
+  "EditProfile": {
+    "name": "Full Name",
+    "namePlaceholder": "Enter your name",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "save": "Save Changes",
+    "changePhoto": "Change Photo",
+    "permissionDenied": "Permission denied to access photos"
+  },
+  "Register": {
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter your password",
+    "createAccount": "Create Account",
+    "fillAllFields": "Please fill in all fields.",
+    "passwordMismatch": "Passwords do not match.",
+    "permissionDenied": "Permission denied to access photos"
+  },
+  "ForgotPassword": {
+    "title": "Forgot Password?",
+    "subtitle": "Enter your registered email address and we'll send you a reset link.",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email",
+    "sendLink": "Send Reset Link",
+    "enterEmail": "Please enter your email address.",
+    "linkSent": "Password reset link sent!",
+    "sentTo": "We have sent it to"
+  },
+  "AboutScreen": {
+    "title": "About Field Tracking App",
+    "description": "Our Field Tracking App helps organizations monitor and manage their field agents in real-time. From tracking live locations to monitoring task status and managing attendance, everything is in one place.",
+    "featuresTitle": "Key Features",
+    "missionTitle": "Our Mission",
+    "mission": "We aim to simplify field operations by providing a single platform to track, manage, and analyze workforce productivity while ensuring transparency and accountability."
+  }
+}

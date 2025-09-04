@@ -1,0 +1,281 @@
+{
+  "SettingsScreen": {
+    "account": "खाते",
+    "editProfile": "प्रोफाइल संपादित करा",
+    "changePassword": "पासवर्ड बदला",
+    "preferences": "प्राधान्ये",
+    "notifications": "सूचना",
+    "darkMode": "डार्क मोड",
+    "language": "भाषा",
+    "support": "मदत",
+    "helpSupport": "मदत आणि समर्थन",
+    "aboutApp": "अॅप बद्दल",
+    "chatBot": "चॅट बॉट",
+    "logOut": "लॉग आऊट",
+    "scanner": "स्कॅनर"
+  },
+  "LoginScreen": {
+    "validationError": "सत्यापन त्रुटी",
+    "enterEmailPassword": "कृपया ईमेल आणि पासवर्ड दोन्ही प्रविष्ट करा.",
+    "forgotPassword": "पासवर्ड विसरलात?",
+    "login": "लॉग इन",
+    "noAccount": "तुमचं खाते नाही का?",
+    "signUp": "साइन अप",
+    "loginFailed": "लॉगिन अयशस्वी",
+    "unexpectedError": "अनपेक्षित प्रतिसाद",
+    "error": "त्रुटी",
+    "unableToLogin": "लॉगिन करू शकत नाही. कृपया नंतर पुन्हा प्रयत्न करा.",
+    "email": "ईमेल",
+    "password": "पासवर्ड"
+  },
+  "WelcomeScreen": {
+    "title": "फील्ड ट्रॅकिंग अॅप",
+    "tagline": "तुमच्या फील्ड क्रियाकलापांचे सहज ट्रॅकिंग, व्यवस्थापन आणि ऑप्टिमायझेशन करा.",
+    "button": "स्वागत",
+    "noAccount": "तुमचं खाते नाही का?",
+    "register": "नोंदणी करा"
+  },
+  "HomeScreen": {
+    "weeklyTaskSummary": "📊 साप्ताहिक कामाचा सारांश",
+    "yourLocation": "🗺️ तुमचे स्थान",
+    "fetchingLocation": "स्थान मिळवत आहे...",
+    "total": "एकूण",
+    "open": "उघडे",
+    "closed": "बंद",
+    "working": "काम सुरू",
+      "attendance": "उपस्थिती",
+   
+    "present": "उपस्थित",
+    "absent": "अनुपस्थित",
+       "today": "आज",
+    "weekly": "साप्ताहिक",
+    "monthly": "मासिक",
+    "noEmployees": "काही कर्मचारी सापडले नाहीत"
+  },
+  "ExpenseScreen": {
+    "title": "खर्च",
+    "add": "+ जोडा",
+    "tabs": {
+      "All": "सर्व",
+      "Pending": "प्रलंबित",
+      "Approved": "मंजूर",
+      "Rejected": "नाकारले",
+      "Paid Out": "भरणा झाला"
+    },
+    "status": {
+      "Pending": "प्रलंबित",
+      "Approved": "मंजूर",
+      "Rejected": "नाकारले",
+      "Paid Out": "भरणा झाला"
+    }
+  },
+  "AddExpenseScreen": {
+    "addExpense": "खर्च जोडा",
+    "ticketNo": "तिकीट क्रमांक",
+    "selectTicket": "तिकीट निवडा",
+    "missingTask": "काम सापडले नाही",
+    "pleaseSelectTask": "कृपया आधी काम निवडा.",
+    "missingFields": "रिकामे फील्ड",
+    "pleaseFillAllFields": "कृपया सर्व फील्ड भरा आणि पावती अपलोड करा.",
+    "saved": "जतन केले",
+    "expenseSaved": "{{category}} खर्च यशस्वीपणे जतन केला.",
+    "amount": "रक्कम",
+    "note": "टीप",
+    "attachBill": "पावती जोडा",
+    "addExpenseButton": "खर्च जोडा",
+    "allExpensesAdded": "या तिकिटासाठी सर्व प्रकारचे खर्च आधीच जोडले आहेत."
+  },
+  "TaskScreen": {
+    "tasks": "नवीन कामे",
+    "openTasks": "प्रगतीत कामे",
+    "closedTasks": "पूर्ण झालेली कामे",
+    "inProgressTasks": "प्रगतीत कामे",
+    "taskNo": "तिकीट क्रमांक",
+    "taskTitle": "कामाचे शीर्षक",
+    "taskDescription": "कामाचे वर्णन",
+    "assignedTo": "ज्याला दिले",
+    "assignedBy": "ज्याने दिले",
+    "priority": "प्राधान्य",
+    "status": "स्थिती",
+    "startDate": "सुरुवात तारीख",
+    "dueDate": "नियत तारीख",
+    "completedDate": "पूर्ण तारीख",
+    "attachments": "संलग्नक",
+    "comments": "टिप्पण्या",
+    "addComment": "टिप्पणी जोडा",
+    "updateStatus": "स्थिती अद्यतनित करा",
+    "noTasksFound": "कोणतेही काम सापडले नाही.",
+    "accept": "स्वीकारा",
+    "decline": "नकार द्या",
+    "category": "श्रेणी",
+    "type": "प्रकार",
+    "siteAddress": "साइटचा पत्ता",
+    "subject": "विषय",
+    "Name": "नाव",
+    "Contact": "संपर्क",
+    "siteName": "साइटचे नाव",
+    "targetDate": "लक्ष्य तारीख",
+    "closeDate": "बंद तारीख"
+  },
+  "TicketDetailsScreen": {
+    "name": "नाव",
+    "TaskNo": "काम क्रमांक",
+    "owner": "मालक",
+    "assignee": "नेमलेला",
+    "start": "सुरु करा",
+    "findRoute": "मार्ग शोधा",
+    "category": "श्रेणी",
+    "subCategory": "उप श्रेणी",
+    "severity": "प्राधान्य",
+    "site": "साइट",
+    "contact": "संपर्क",
+    "firstOpened": "पहिल्यांदा उघडले",
+    "closedDate": "बंद तारीख",
+    "targetEndTime": "लक्ष्य समाप्ती वेळ",
+    "taskType": "कामाचा प्रकार",
+    "requisition": "मागणी तपशील",
+    "ticket": "तिकीट तपशील"
+  },
+  "ProgressTrackerScreen": {
+    "title": "काम प्रगती ट्रॅकर",
+    "descriptionPlaceholder": "वर्णन लिहा",
+    "goToSignature": "स्वाक्षरीकडे जा",
+    "Requisition": "मागणी",
+    "completeStep": "पायरी पूर्ण करा",
+    "steps": {
+      "pending": "प्रलंबित",
+      "started": "सुरू केले",
+      "inProgress": "प्रगतीत",
+      "onSite": "साइटवर",
+      "workCompleted": "काम पूर्ण झाले",
+      "reportSubmitted": "अहवाल सादर",
+      "verified": "सत्यापित",
+      "finished": "पूर्ण"
+    }
+  },
+  "signature": {
+    "title": "स्वाक्षरी",
+    "instruction": "कृपया खाली स्वाक्षरी करा आणि टिप्पणी लिहा.",
+    "placeholder": "तुमची टिप्पणी लिहा",
+    "clear": "साफ करा",
+    "submit": "सबमिट करा",
+    "successTitle": "✅ यशस्वी",
+    "successMessage": "स्वाक्षरी यशस्वीपणे जतन केली!",
+    "holdOnTitle": "✋ थांबा",
+    "holdOnMessage": "सबमिट करण्याआधी कृपया स्वाक्षरी करा.",
+    "requiredTitle": "✍️ आवश्यक",
+    "requiredMessage": "कृपया टिप्पणी लिहा."
+  },
+  "attendanceList": {
+    "employeeList": "कर्मचारी यादी",
+    "calendar": "दिनदर्शिका",
+    "camera": "कॅमेरा",
+    "success": "यशस्वी",
+    "attendanceSubmitted": "हजेरी सादर झाली!",
+    "incomplete": "अपूर्ण",
+    "markAllAttendance": "कृपया सर्व कर्मचाऱ्यांची हजेरी नोंदवा.",
+    "submitAttendance": "हजेरी सादर करा",
+    "presentShort": "उ",
+    "absentShort": "अनु",
+    "permissionRequired": "परवानगी आवश्यक",
+    "cameraPermissionMessage": "कॅमेरा वापरण्यास परवानगी आवश्यक आहे.",
+    "contactNO": "संपर्क सापडला नाही"
+  },
+  "attendanceRecord": {
+    "title": "हजेरी",
+    "record": "हजेरी रेकॉर्ड",
+    "tabs": {
+      "today": "आज",
+      "weekly": "साप्ताहिक",
+      "monthly": "मासिक"
+    },
+    "status": {
+      "present": "उपस्थित",
+      "absent": "अनुपस्थित",
+      "leave": "रजा"
+    },
+    "noData": "कोणताही हजेरी डेटा सापडला नाही."
+  },
+  "RequisitionScreen": {
+    "title": "मागणी जोडा",
+    "uploadedDocuments": "दस्तऐवज अपलोड करा",
+     "documents": "कागदपत्रे",
+    "camera": "कॅमेरा",
+    "fields": {
+      "title": "शीर्षक",
+      "description": "वर्णन"
+    },
+    "placeholders": {
+      "title": "मागणीचे शीर्षक लिहा",
+      "description": "वर्णन लिहा"
+    },
+    "submit": "सबमिट करा"
+  },
+  "changePassword": {
+    "current": "सध्याचा पासवर्ड",
+    "new": "नवा पासवर्ड",
+    "confirm": "नवा पासवर्ड पुष्टी करा",
+    "placeholderCurrent": "सध्याचा पासवर्ड लिहा",
+    "placeholderNew": "नवा पासवर्ड लिहा",
+    "placeholderConfirm": "नवा पासवर्ड पुष्टी करा",
+    "update": "पासवर्ड अपडेट करा",
+    "errorFill": "कृपया सर्व फील्ड भरा",
+    "errorMismatch": "नवे पासवर्ड जुळत नाहीत",
+    "errorGeneric": "पासवर्ड बदलण्यात अयशस्वी. कृपया पुन्हा प्रयत्न करा."
+  },
+  "chatBotScreen": {
+    "welcome": "नमस्कार! मी आज तुमची कशी मदत करू शकतो?",
+    "liveSupport": "थेट समर्थन",
+    "Type_a_message": "संदेश लिहा",
+    "faq_openingHours": "तुमचे उघडण्याचे वेळ काय आहे?",
+    "faq_refundPolicy": "तुमची परतावा पॉलिसी काय आहे?",
+    "faq_contactInfo": "मी तुमच्याशी कसा संपर्क करू?",
+    "faq_openingHours_answer": "आम्ही सोमवार ते शनिवार सकाळी 9 ते रात्री 9 पर्यंत खुले असतो.",
+    "faq_refundPolicy_answer": "खरेदीपासून 30 दिवसांच्या आत पावतीसह परतावा उपलब्ध आहे.",
+    "faq_contactInfo_answer": "तुम्ही आम्हाला support@example.com वर ईमेल करू शकता किंवा 123-456-7890 वर कॉल करू शकता."
+  },
+  "EditProfile": {
+    "name": "पूर्ण नाव",
+    "namePlaceholder": "तुमचे नाव लिहा",
+    "email": "ईमेल पत्ता",
+    "emailPlaceholder": "तुमचा ईमेल लिहा",
+    "phone": "फोन नंबर",
+    "phonePlaceholder": "तुमचा फोन नंबर लिहा",
+    "save": "बदल जतन करा",
+    "changePhoto": "फोटो बदला",
+    "permissionDenied": "फोटो वापरण्यास परवानगी नाकारली"
+  },
+  "Register": {
+    "name": "पूर्ण नाव",
+    "namePlaceholder": "तुमचे पूर्ण नाव लिहा",
+    "email": "ईमेल पत्ता",
+    "emailPlaceholder": "तुमचा ईमेल लिहा",
+    "phone": "फोन नंबर",
+    "phonePlaceholder": "तुमचा फोन नंबर लिहा",
+    "password": "पासवर्ड",
+    "passwordPlaceholder": "तुमचा पासवर्ड लिहा",
+    "confirmPassword": "पासवर्ड पुष्टी करा",
+    "confirmPasswordPlaceholder": "तुमचा पासवर्ड पुन्हा लिहा",
+    "createAccount": "खाते तयार करा",
+    "fillAllFields": "कृपया सर्व फील्ड भरा.",
+    "passwordMismatch": "पासवर्ड जुळत नाहीत.",
+    "permissionDenied": "फोटो वापरण्यास परवानगी नाकारली"
+  },
+  "ForgotPassword": {
+    "title": "पासवर्ड विसरलात?",
+    "subtitle": "तुमचा नोंदणीकृत ईमेल पत्ता लिहा आणि आम्ही तुम्हाला रीसेट लिंक पाठवू.",
+    "email": "ईमेल पत्ता",
+    "emailPlaceholder": "तुमचा ईमेल लिहा",
+    "sendLink": "रीसेट लिंक पाठवा",
+    "enterEmail": "कृपया तुमचा ईमेल पत्ता लिहा.",
+    "linkSent": "पासवर्ड रीसेट लिंक पाठवली!",
+    "sentTo": "आम्ही हे पाठवले आहे"
+  },
+  "AboutScreen": {
+    "title": "फील्ड ट्रॅकिंग अॅप बद्दल",
+    "description": "आमचा फील्ड ट्रॅकिंग अॅप संस्थांना त्यांच्या फील्ड एजंट्सचे रिअल-टाइममध्ये निरीक्षण आणि व्यवस्थापन करण्यात मदत करतो. थेट स्थान ट्रॅकिंगपासून कामाची स्थिती आणि उपस्थिती व्यवस्थापनापर्यंत, सर्व काही एका ठिकाणी.",
+    "featuresTitle": "मुख्य वैशिष्ट्ये",
+    "missionTitle": "आमचे उद्दिष्ट",
+    "mission": "फील्ड ऑपरेशन्स सुलभ करण्यासाठी आम्ही एकाच प्लॅटफॉर्मद्वारे कार्यक्षमता ट्रॅक, व्यवस्थापित आणि विश्लेषण करतो तसेच पारदर्शकता आणि जबाबदारी सुनिश्चित करतो."
+  }
+}

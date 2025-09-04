@@ -1,0 +1,26 @@
+const colors = {
+  primary: '#FF6B00',
+  primaryLight: 'hsl(187, 63%, 43%)',
+  orange: 'hsl(0, 67%, 66%)',
+  orangeLight: 'hsl(15, 74%, 65%)',
+  primaryForeground: 'hsl(186, 37%, 89%)',
+  link: 'hsl(14, 95%, 75%)',
+  error: 'hsl(358, 58%, 52%)',
+  mandatory: 'hsl(0, 96%, 41%)',
+  passError: 'hsl(3, 71%, 49%)',
+  success: 'hsl(138, 70%, 53%)',
+  mutedred: 'hsl(358, 59%, 91%)',
+  white: 'hsl(0, 0%, 100%)',
+  black: 'hsl(188, 86%, 5%)',
+  tabRed: 'hsl(0, 89%, 60%)',
+  money: ' hsl(161, 46%, 48%)',
+  gray: 'hsl(192, 15%, 94%)',
+  lineGray: 'hsl(230, 35%, 95%)',
+  darkgray: 'hsl(187, 6%, 50%)',
+  grayTwo: 'hsl(189, 16%, 90%)',
+  grayThree: 'hsl(209, 9%, 51%)',
+  grayFour: '	hsl(189, 14%, 28%)',
+  icongray: 'hsl(185, 8%, 73%)',
+};
+
+export default colors;

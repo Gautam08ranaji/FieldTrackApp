@@ -1,0 +1,280 @@
+{
+  "SettingsScreen": {
+    "account": "ఖాతా",
+    "editProfile": "ప్రొఫైల్ సవరించండి",
+    "changePassword": "పాస్వర్డ్ని మార్చండి",
+    "preferences": "ప్రాధాన్యతలు",
+    "notifications": "సూచనలు",
+    "darkMode": "డార్క్ మోడ్",
+    "language": "భాష",
+    "support": "సహాయం",
+    "helpSupport": "సహాయం & మద్దతు",
+    "aboutApp": "అప్ గురించి",
+    "chatBot": "చాట్ బాట్",
+    "logOut": "లాగ్ అవుట్",
+    "scanner": "స్కానర్"
+  },
+  "LoginScreen": {
+    "validationError": "చెల్లింపు లోపం",
+    "enterEmailPassword": "దయచేసి ఇమెయిల్ మరియు పాస్వర్డ్ రెండింటినీ నమోదు చేయండి.",
+    "forgotPassword": "పాస్వర్డ్ మర్చిపోయారా?",
+    "login": "లాగిన్",
+    "noAccount": "ఖాతా లేదు?",
+    "signUp": "సైన్ అప్",
+    "loginFailed": "లాగిన్ విఫలమైంది",
+    "unexpectedError": "అనూహ్యమైన ప్రతిస్పందన",
+    "error": "లోపం",
+    "unableToLogin": "లాగిన్ చేయలేకపోయాము. దయచేసి తర్వాత ప్రయత్నించండి.",
+    "email": "ఇమెయిల్",
+    "password": "పాస్వర్డ్"
+  },
+  "WelcomeScreen": {
+    "title": "ఫీల్డ్ ట్రాకింగ్ యాప్",
+    "tagline": "మీ ఫీల్డ్ కార్యకలాపాలను సులభంగా ట్రాక్ చేయండి, నిర్వహించండి మరియు ఆప్టిమైజ్ చేయండి.",
+    "button": "స్వాగతం",
+    "noAccount": "ఖాతా లేదు?",
+    "register": "నమోదు చేయండి"
+  },
+  "HomeScreen": {
+    "weeklyTaskSummary": "📊 వారానికి పనుల సారాంశం",
+    "yourLocation": "🗺️ మీ స్థానం",
+    "fetchingLocation": "స్థానాన్ని పొందుతున్నాం...",
+    "total": "మొత్తం",
+    "open": "తెరిచి ఉంది",
+    "closed": "మూసివేయబడింది",
+    "working": "పనిలో ఉంది",
+       "attendance": "హాజరు",
+
+    "present": "హాజరు",
+    "absent": "లేరు",
+     "today": "నేడు",
+    "weekly": "వారం వారీ",
+    "monthly": "నెలవారీ",
+    "noEmployees": "ఎక్కడా ఉద్యోగులు లేరు"
+  },
+  "ExpenseScreen": {
+    "title": "ఖర్చు",
+    "add": "+ జోడించండి",
+    "tabs": {
+      "All": "అన్నీ",
+      "Pending": "మిగిలి ఉన్నవి",
+      "Approved": "అంగీకరించబడింది",
+      "Rejected": "తిరస్కరించబడింది",
+      "Paid Out": "చెల్లించబడింది"
+    },
+    "status": {
+      "Pending": "మిగిలి ఉన్నవి",
+      "Approved": "అంగీకరించబడింది",
+      "Rejected": "తిరస్కరించబడింది",
+      "Paid Out": "చెల్లించబడింది"
+    }
+  },
+  "AddExpenseScreen": {
+    "addExpense": "ఖర్చు జోడించండి",
+    "ticketNo": "టికెట్ నం",
+    "selectTicket": "టికెట్ ఎంచుకోండి",
+    "missingTask": "పని లేదు",
+    "pleaseSelectTask": "దయచేసి ముందుగా పని ఎంచుకోండి.",
+    "missingFields": "పూర్తి చేయాల్సిన వివరాలు మిస్సవు",
+    "pleaseFillAllFields": "దయచేసి అన్ని వివరాలు పూరించండి మరియు అటాచ్మెంట్ అప్లోడ్ చేయండి.",
+    "saved": "సేవ్ చేయబడింది",
+    "expenseSaved": "{{category}} ఖర్చు విజయవంతంగా సేవ్ అయింది.",
+    "amount": "మొత్తం",
+    "note": "గమనిక",
+    "attachBill": "బిల్లు జతచేయండి",
+    "addExpenseButton": "ఖర్చు జోడించండి",
+    "allExpensesAdded": "ఈ టికెట్ కోసం అన్ని ఖర్చుల రకాలు ఇప్పటికే జోడించబడ్డాయి."
+  },
+  "TaskScreen": {
+    "tasks": " కొత్త పనులు",
+    "openTasks": "ప్రగతిలో ఉన్నాయి",
+    "closedTasks": "మూసివేయబడిన పనులు",
+    "inProgressTasks": "ప్రగతిలో ఉన్న పనులు",
+    "taskNo": "టికెట్ నం",
+    "taskTitle": "పని శీర్షిక",
+    "taskDescription": "పని వివరణ",
+    "assignedTo": "పంపిణీ చేయబడింది",
+    "assignedBy": "పంపినవారు",
+    "priority": "ప్రాధాన్యత",
+    "status": "స్థితి",
+    "startDate": "ప్రారంభ తేదీ",
+    "dueDate": "ముగింపు తేదీ",
+    "completedDate": "పూర్తయిన తేదీ",
+    "attachments": "అటాచ్మెంట్లు",
+    "comments": "వ్యాఖ్యలు",
+    "addComment": "వ్యాఖ్య జోడించండి",
+    "updateStatus": "స్థితిని నవీకరించండి",
+    "noTasksFound": "పనులు కనబడలేదు.",
+    "accept": "ఆమోదించండి",
+    "decline": "నిరాకరించండి",
+    "category": "వర్గం",
+    "type": "రకం",
+    "siteAddress": "సైట్ చిరునామా",
+    "subject": "విషయం",
+    "Name": "పేరు",
+    "Contact": "సంప్రదింపు",
+    "siteName": "సైట్ పేరు",
+    "targetDate": "లక్ష్య తేదీ",
+    "closeDate": "మూసిన తేదీ"
+  },
+  "TicketDetailsScreen": {
+    "name": "పేరు",
+    "TaskNo": "టికెట్ నం",
+    "owner": "మాలిక",
+    "assignee": "అసైన్ చేసినవారు",
+    "start": "ప్రారంభం",
+    "findRoute": "మార్గం కనుగొనండి",
+    "category": "వర్గం",
+    "subCategory": "ఉపవర్గం",
+    "severity": "ప్రాధాన్యత",
+    "site": "సైట్",
+    "contact": "సంప్రదింపు",
+    "firstOpened": "మొదట తెరుచుకున్న తేదీ",
+    "closedDate": "మూసిన తేదీ",
+    "targetEndTime": "లక్ష్య ముగింపు సమయం",
+    "taskType": "పని రకం",
+    "requisition": "రివిజిషన్ వివరాలు",
+    "ticket": "టికెట్ వివరాలు"
+  },
+  "ProgressTrackerScreen": {
+    "title": "పని పురోగతి ట్రాకర్",
+    "descriptionPlaceholder": "వివరణ నమోదు చేయండి",
+    "goToSignature": "సంతకం చేయడానికి వెళ్లండి",
+    "Requisition": "రివిజిషన్",
+    "completeStep": "దశ పూర్తి చేయండి",
+    "steps": {
+      "pending": "మిగిలి ఉంది",
+      "started": "ప్రారంభించబడింది",
+      "inProgress": "పనిలో ఉంది",
+      "onSite": "సైట్ లో ఉంది",
+      "workCompleted": "పని పూర్తయింది",
+      "reportSubmitted": "రిపోర్టు సమర్పించబడింది",
+      "verified": "తడుగు",
+      "finished": "ముగించబడింది"
+    }
+  },
+  "signature": {
+    "title": "సంతకం",
+    "instruction": "దయచేసి దిగువకు సంతకం చేయండి మరియు ఒక గమనిక నమోదు చేయండి.",
+    "placeholder": "గమనిక నమోదు చేయండి",
+    "clear": "తొలగించండి",
+    "submit": "సమర్పించండి",
+    "successTitle": "✅ విజయవంతం",
+    "successMessage": "సంతకం విజయవంతంగా సేవ్ అయింది!",
+    "holdOnTitle": "✋ ఆగండి",
+    "holdOnMessage": "దయచేసి సమర్పించడానికి ముందుగా సంతకం చేయండి.",
+    "requiredTitle": "✍️ అవసరం",
+    "requiredMessage": "దయచేసి గమనికను నమోదు చేయండి."
+  },
+  "attendanceList": {
+    "employeeList": "ఉద్యోగి జాబితా",
+    "calendar": "కాలెండర్",
+    "camera": "కెమెరా",
+    "success": "విజయం",
+    "attendanceSubmitted": "హాజరు సమర్పించబడింది!",
+    "incomplete": "అపూర్తి",
+    "markAllAttendance": "దయచేసి అన్ని ఉద్యోగుల హాజరును గుర్తించండి.",
+    "submitAttendance": "హాజరు సమర్పించండి",
+    "presentShort": "హ",
+    "absentShort": "ల",
+    "permissionRequired": "అనుమతి అవసరం",
+    "cameraPermissionMessage": "కెమెరా యాక్సెస్ అవసరం.",
+    "contactNO": "సంప్రదింపు లేదు"
+  },
+  "attendanceRecord": {
+    "title": "హాజరు",
+    "record": "హాజరు రికార్డు",
+    "tabs": {
+      "today": "నేడు",
+      "weekly": "వారం",
+      "monthly": "మాసం"
+    },
+    "status": {
+      "present": "హాజరు",
+      "absent": "లేద",
+      "leave": "అవకాశం"
+    },
+    "noData": "హాజరు డేటా కనబడలేదు."
+  },
+  "RequisitionScreen": {
+    "title": "రివిజిషన్ జోడించండి",
+    "uploadedDocuments": "డాక్యుమెంట్లు అప్లోడ్ చేయండి",
+    "documents": "పత్రాలు",
+    "camera": "కెమెరా",
+    "fields": {
+      "title": "శీర్షిక",
+      "description": "వివరణ"
+    },
+    "placeholders": {
+      "title": "రివిజిషన్ శీర్షికను నమోదు చేయండి",
+      "description": "వివరణను నమోదు చేయండి"
+    },
+    "submit": "సమర్పించండి"
+  },
+  "changePassword": {
+    "current": "ప్రస్తుత పాస్వర్డ్",
+    "new": "కొత్త పాస్వర్డ్",
+    "confirm": "కొత్త పాస్వర్డ్ నిర్ధారించండి",
+    "placeholderCurrent": "ప్రస్తుత పాస్వర్డ్ నమోదు చేయండి",
+    "placeholderNew": "కొత్త పాస్వర్డ్ నమోదు చేయండి",
+    "placeholderConfirm": "కొత్త పాస్వర్డ్ నిర్ధారించండి",
+    "update": "పాస్వర్డ్ అప్డేట్ చేయండి",
+    "errorFill": "దయచేసి అన్ని ఫీల్డులను పూరించండి",
+    "errorMismatch": "కొత్త పాస్వర్డ్లు సరిపోలుట లేవు",
+    "errorGeneric": "పాస్వర్డ్ మార్చడంలో విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "chatBotScreen": {
+    "welcome": "హాయ్! నేను మీకు ఎలా సహాయం చేయగలను?",
+    "liveSupport": "లైవ్ మద్దతు",
+    "Type_a_message": "సందేశం టైప్ చేయండి",
+    "faq_openingHours": "మీ పని గంటలు ఏమిటి?",
+    "faq_refundPolicy": "మీ రీఫండ్ విధానం ఏమిటి?",
+    "faq_contactInfo": "మీతో ఎలా సంప్రదించాలి?",
+    "faq_openingHours_answer": "మనం సోమవారం నుండి శనివారం, ఉదయం 9 నుండి రాత్రి 9 వరకు పనిచేస్తున్నాము.",
+    "faq_refundPolicy_answer": "రిఫండ్‌లు కొనుగోలు తేదీ నుండి 30 రోజులలో అందుబాటులో ఉంటాయి, రసీదుతో.",
+    "faq_contactInfo_answer": "మీకు support@example.com కు ఇమెయిల్ చేయవచ్చు లేదా 123-456-7890 కి కాల్ చేయవచ్చు."
+  },
+  "EditProfile": {
+    "name": "పూర్తి పేరు",
+    "namePlaceholder": "మీ పేరు నమోదు చేయండి",
+    "email": "ఇమెయిల్ చిరునామా",
+    "emailPlaceholder": "మీ ఇమెయిల్ నమోదు చేయండి",
+    "phone": "ఫోన్ నెంబర్",
+    "phonePlaceholder": "మీ ఫోన్ నెంబర్ నమోదు చేయండి",
+    "save": "మార్పులను సేవ్ చేయండి",
+    "changePhoto": "ఫోటో మార్చండి",
+    "permissionDenied": "ఫోటోలు యాక్సెస్ చేసేందుకు అనుమతి లేదు"
+  },
+  "Register": {
+    "name": "పూర్తి పేరు",
+    "namePlaceholder": "మీ పూర్తి పేరు నమోదు చేయండి",
+    "email": "ఇమెయిల్ చిరునామా",
+    "emailPlaceholder": "మీ ఇమెయిల్ నమోదు చేయండి",
+    "phone": "ఫోన్ నెంబర్",
+    "phonePlaceholder": "మీ ఫోన్ నెంబర్ నమోదు చేయండి",
+    "password": "పాస్వర్డ్",
+    "passwordPlaceholder": "మీ పాస్వర్డ్ నమోదు చేయండి",
+    "confirmPassword": "పాస్వర్డ్ నిర్ధారించండి",
+    "confirmPasswordPlaceholder": "మీ పాస్వర్డ్ మళ్లీ నమోదు చేయండి",
+    "createAccount": "ఖాతా సృష్టించండి",
+    "fillAllFields": "దయచేసి అన్ని వివరాలను పూరించండి.",
+    "passwordMismatch": "పాస్వర్డ్లు సరిపోలడం లేదు.",
+    "permissionDenied": "ఫోటోలు యాక్సెస్ చేసేందుకు అనుమతి లేదు"
+  },
+  "ForgotPassword": {
+    "title": "పాస్వర్డ్ మర్చిపోయారా?",
+    "subtitle": "మీ నమోదు చేసిన ఇమెయిల్ చిరునామాను నమోదు చేయండి, మేము మీకు రీసెట్ లింక్ పంపుతాము.",
+    "email": "ఇమెయిల్ చిరునామా",
+    "emailPlaceholder": "మీ ఇమెయిల్ నమోదు చేయండి",
+    "sendLink": "రీసెట్ లింక్ పంపండి",
+    "enterEmail": "దయచేసి మీ ఇమెయిల్ చిరునామాను నమోదు చేయండి.",
+    "linkSent": "పాస్వర్డ్ రీసెట్ లింక్ పంపబడింది!",
+    "sentTo": "మేము దీన్ని పంపాము"
+  },"AboutScreen": {
+  "title": "ఫీల్డ్ ట్రాకింగ్ యాప్ గురించి",
+  "description": "మా ఫీల్డ్ ట్రాకింగ్ యాప్ సంస్థలకు వారి ఫీల్డ్ ఏజెంట్లను రియల్-టైమ్‌లో పర్యవేక్షించి నిర్వహించడంలో సహాయపడుతుంది. లైవ్ లొకేషన్ ట్రాకింగ్ నుండి టాస్క్ స్థితిని పర్యవేక్షించడం మరియు హాజరు నిర్వహణ వరకు, అన్ని ఒకే చోట ఉన్నాయి.",
+  "featuresTitle": "ముఖ్య ఫీచర్స్",
+  "missionTitle": "మా లక్ష్యం",
+  "mission": "పారదర్శకత మరియు బాధ్యతాయుతతను నిర్ధారిస్తూ, ఉద్యోగుల ఉత్పాదకతను ట్రాక్ చేయడం, నిర్వహించడం మరియు విశ్లేషించేందుకు ఒకే వేదికను అందించడం ద్వారా ఫీల్డ్ కార్యకలాపాలను సరళతరం చేయడమే మా లక్ష్యం."
+}
+}
